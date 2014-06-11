@@ -4,7 +4,7 @@ Nodebots day is a community oriented event aimed at bringing people together to 
 
 As technology becomes more ubiquitous and networks become cheaper and more accessible, the number of smart devices available in our environments is going to skyrocket.
 
-NodeBots is about playing with technology and focussing on designers and developers who come from primarily a web background and get them playing with more physically oriented technologies. This is done through robotics because just about everyone loves building something that moves, but making a physical thing respond to based on human interaction is a critical facet of the next generation of smart devices.
+NodeBots is about playing with technology and focussing on designers, developers and students who come from primarily a web background and get them playing with more physically oriented technologies. This is done through robotics because just about everyone loves building something that moves, but making a physical thing respond based on human interaction is a critical facet of the next generation of smart devices.
 
 NodeBots Days are designed to be inclusive and welcoming environments where people can play, learn and experiment in a safe environment and collaborate with others of similar skill levels as well as learn from more experienced mentors, many of whom are working with this technology every day.
 
@@ -14,7 +14,7 @@ Over this time over 120 people have participated in a NodeBots event in Australi
 
 In 2014 we are looking to increase the number of participants and for the first time will be running events concurrently in Brisbane, Melbourne and Sydney on July 26 2014 with well over 100 participants expected on that day alone.
 
-We are also looking to establish ongoing local community events for people to continue on and share their knowledge with others. Finally, the goal is to expand the footprint of events to other cities and regional areas in Australia to make these events as accessible as possible.
+We are also looking to establish ongoing local community events and meetup groups for people to continue on and share their knowledge with others. Finally, the goal is to expand the footprint of events to other cities and regional areas in Australia to make these events as accessible as possible.
 
 # Why do we need sponsors?
 
@@ -24,7 +24,8 @@ NodeBots events are intended to be run not for profit in order to provide access
 
 To run these events, we need space, internet, ideally food to keep people fuelled and equipment for participants to use. All of this has a cost implication and our sponsors help by either providing these things directly or by providing finance to go towards them.
 
-This in turn means that the event can be run at nominal cost to the participant and as a result we have had children and students attend as well as those groups who are not traditional robotics groups. ---- needs rewording
+
+We aim to run each event at nominal cost to the participants so that we can make them affordable for students, kids and members of the community who might not normally have access to work with robotics hardware.
 
 ## We can't provide cash - what else can we do?
 
