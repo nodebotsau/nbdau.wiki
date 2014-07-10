@@ -6,7 +6,7 @@ NodeBots is about playing with technology and focussing on designers, developers
 
 # What do sponsors get out of sponsoring the event?
 
-The main thing sponsors get is community exposure. All of our sponsors regardless have presence in all communication about the event including:
+The main thing sponsors get is brand exposure to the community. All of our sponsors have presence in all communication about the event including:
 
 * sign up pages and event pages
 * official nodebots day website
@@ -14,7 +14,7 @@ The main thing sponsors get is community exposure. All of our sponsors regardles
 * all email correspondence that goes out to participants which is approximately 5-8 communications ahead of the event and 2-3 afterwards.
 * highlights during start of day briefing and finishing up show and tell / workshops
 
-If desired, sponsors can have a table with materials on it available at the event so participants can find out more.  For those partners providing product / equipment for participants to use we are also happy for partner staff to run sideline workshops for participants to learn more about how to use and play with those devices - though this is elective on the part of the participant.
+If desired, sponsors can have a table with materials on it at the event so participants can find out more.  For those partners providing product / equipment for participants, we are also happy for partner staff to run sideline workshops for participants to learn more about how to use and play with those devices - though this is elective on the part of the participants.
 
 Finally all sponsors are very welcome to send members of their team to the event so they too can participate in NodeBots day and hopefully bring back some of the event content to the sponsors business.
 
@@ -24,7 +24,7 @@ Quite simply it's about cost. All mentors and organisers of the events work for 
 
 NodeBots events are intended to be run not for profit in order to provide access to anyone who wants to attend with no exclusions as a result of their ability to pay for the event or materials to use during the day.
 
-To run these events, we need space, internet, ideally food to keep people fuelled and equipment for participants to use. All of this has a cost implication and our sponsors help by either providing these things directly or by providing finance to go towards them.
+To run these events, we need space, internet, some food and drink to keep people fuelled and equipment for participants to use. All of this has a cost and our sponsors help by either providing these things directly or by providing funds to go towards them.
 
 We aim to run each event at nominal cost to the participants so that we can make them affordable for students, kids and members of the community who might not normally have access to work with robotics hardware.
 
@@ -40,7 +40,7 @@ Here are the sorts of things we need:
 
 ## our company makes X product - can we give them to your participants?
 
-You sure can. Devices like the spark core and parrot at drones have been provided to other node bots days in order to generate interest within a community that will naturally hack on them and make them do interesting things. If you have a connected product and you want to see what people can do with them then there are a few options:
+You sure can. Devices like the Spark Core and Parrot AR drones have been provided to other node bots days in order to generate interest within a community that will naturally hack on them and make them do interesting things. If you have a connected product and you want to see what people can do with them then there are a few options:
 
 * bring some along and allow people to play with them during the day - maybe give a couple away for the neatest ideas done with them. NICTA and Ninja Blocks have done this before.
 * provide one to everyone attending the day - this is a good way to get feedback on your product as well as people playing around building ways to interact with them
