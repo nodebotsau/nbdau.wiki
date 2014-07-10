@@ -30,13 +30,13 @@ We aim to run each event at nominal cost to the participants so that we can make
 
 ## We can't provide cash - what else can we do?
 
-Here are the sorts of things we need:
+Here are the sorts of things we need with representative costs associated to each of them:
 
-* food for participants and mentors to keep everyone going through the day
-* space to operate in
-* wifi and equipment to locally mirror software that is needed so we are less reliant on internet
-* consumables - wire, fabrication stuff etc
-* kits - experimenter and robot kits to teach with which can be used ongoing
+* food for participants and mentors to keep everyone going through the day (Approximately $500 at each location)
+* space to operate in (between $1000-5000 for each location)
+* wifi and equipment to locally mirror software that is needed so we are less reliant on internet (can be additional cost of up to $500 for a day)
+* consumables - wire, fabrication stuff etc (approximately $250-$500 per location)
+* kits - experimenter and robot kits to teach with which can be used ongoing. (Experimenter kits are $50 each and robotics kits are $100 each).
 
 ## our company makes X product - can we give them to your participants?
 
