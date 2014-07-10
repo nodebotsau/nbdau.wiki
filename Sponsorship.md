@@ -18,6 +18,8 @@ If desired, sponsors can have a table with materials on it at the event so parti
 
 Finally all sponsors are very welcome to send members of their team to the event so they too can participate in NodeBots day and hopefully bring back some of the event content to the sponsors business.
 
+If you'd like to discuss sponsorship or partnership opportunities please get in touch with [Andrew Fisher](mailto:ajfisher.td@gmail.com).
+
 # Why do we need sponsors?
 
 Quite simply it's about cost. All mentors and organisers of the events work for free, giving up their time to organise and participate on the day, including funding their own travel interstate to do so. They also contribute their expertise in developing software, platforms and educational material for participants to learn with. All of this is made open source for the benefit of the community in Australia and internationally.
@@ -38,7 +40,7 @@ Here are the sorts of things we need with representative costs associated to eac
 * consumables - wire, fabrication stuff etc (approximately $250-$500 per location)
 * kits - experimenter and robot kits to teach with which can be used ongoing. (Experimenter kits are $50 each and robotics kits are $100 each).
 
-## our company makes X product - can we give them to your participants?
+## Our company makes X product - can we give them to your participants?
 
 You sure can. Devices like the Spark Core and Parrot AR drones have been provided to other node bots days in order to generate interest within a community that will naturally hack on them and make them do interesting things. If you have a connected product and you want to see what people can do with them then there are a few options:
 
@@ -81,3 +83,7 @@ Over this time over 120 people have participated in a NodeBots event in Australi
 In 2014 we are looking to increase the number of participants and for the first time will be running events concurrently in Brisbane, Melbourne and Sydney on July 26 2014 with well over 100 participants expected on that day alone.
 
 We are also looking to establish ongoing local community events and meetup groups for people to continue on and share their knowledge with others. Finally, the goal is to expand the footprint of events to other cities and regional areas in Australia to make these events as accessible as possible.
+
+# Let's talk further
+
+If you'd like to discuss sponsorship or partnership opportunities please get in touch with [Andrew Fisher](mailto:ajfisher.td@gmail.com).
