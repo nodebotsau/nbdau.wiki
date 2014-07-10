@@ -18,7 +18,7 @@ If desired, sponsors can have a table with materials on it at the event so parti
 
 Finally all sponsors are very welcome to send members of their team to the event so they too can participate in NodeBots day and hopefully bring back some of the event content to the sponsors business.
 
-If you'd like to discuss sponsorship or partnership opportunities please get in touch with [Andrew Fisher](mailto:ajfisher.td@gmail.com).
+If you'd like to discuss sponsorship or partnership opportunities please get in touch with [Andrew Fisher](mailto:sponsorship@nodebotdsau.io).
 
 # Why do we need sponsors?
 
@@ -86,4 +86,4 @@ We are also looking to establish ongoing local community events and meetup group
 
 # Let's talk further
 
-If you'd like to discuss sponsorship or partnership opportunities please get in touch with [Andrew Fisher](mailto:ajfisher.td@gmail.com).
+If you'd like to discuss sponsorship or partnership opportunities please get in touch with [Andrew Fisher](mailto:sponsorship@nodebotsau.io).
