@@ -14,7 +14,7 @@ The main thing sponsors get is community exposure. All of our sponsors regardles
 * all email correspondence that goes out to participants which is approximately 5-8 communications ahead of the event and 2-3 afterwards.
 * highlights during start of day briefing and finishing up show and tell / workshops
 
-If desired, sponsors can have a table with materials on it available at the event so participants can find out more.  For those partners providing product / equipment for participants to use we are also happy for partner staff to run sideline workshops for participants tom learn more about how to use and play with those devices - though this is elective on the part of the participant.
+If desired, sponsors can have a table with materials on it available at the event so participants can find out more.  For those partners providing product / equipment for participants to use we are also happy for partner staff to run sideline workshops for participants to learn more about how to use and play with those devices - though this is elective on the part of the participant.
 
 Finally all sponsors are very welcome to send members of their team to the event so they too can participate in NodeBots day and hopefully bring back some of the event content to the sponsors business.
 
